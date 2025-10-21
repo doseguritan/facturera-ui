@@ -1,0 +1,72 @@
+.page-header {
+    height: 70px;
+    width: 100%;
+    color: rgb(255, 255, 255)
+}
+.page-header > .header-section {
+    display: flex;
+    justify-content: space-between;
+    height: 70px;
+    width: 75%;
+    margin: auto;
+    align-items: flex-end;
+}
+.page-header > .header-section > a {
+    height: max-content;
+}
+
+.page-header > .header-section > a > img {
+    width: auto;
+    height: 2rem;
+}
+.page-header > .header-section > div {
+    display: flex;
+    gap: 3rem;
+}
+
+.page-header > .header-section > div > div.links {
+    display: flex;
+    gap: 3rem;
+}
+
+.page-header > .header-section > div > div > a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.page-header > .header-section > div > div.language-selector { 
+    position: relative;
+}
+
+.page-header > .header-section > div > div.language-selector,
+.page-header > .header-section > div > div.language-selector > div.lang-options > div > div {
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.page-header > .header-section > div > div.language-selector > img,
+.page-header > .header-section > div > div.language-selector > div.lang-options > div > img {
+    width: 26px;
+    height: 18px;
+    margin-left: 5px;
+}
+
+.page-header > .header-section > div > div.language-selector > div.lang-options {
+    position: absolute;
+    left: -1rem;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    margin-top: 0.3rem;
+    background-color: #ffffff;
+}
+.page-header > .header-section > div > div.language-selector > div.lang-options > div {
+    margin: 0.5rem;
+    display: flex;
+    justify-content: space-between;
+}
+.page-header > .header-section > div > div.language-selector > div.lang-options > div > div {
+    color: #000000;
+}
